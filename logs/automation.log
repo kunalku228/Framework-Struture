@@ -1,0 +1,24 @@
+2026-06-29 12:32:49 INFO  TC001_AccountRegistrationTest:22 - ************Starting TC001 Account Registration test************************
+2026-06-29 12:32:49 INFO  TC001_AccountRegistrationTest:27 - Clicked on Account Page
+2026-06-29 12:32:49 INFO  TC001_AccountRegistrationTest:29 - Clicked on Registration Page
+2026-06-29 12:32:49 INFO  TC001_AccountRegistrationTest:31 - Providing Customer detail
+2026-06-29 12:32:51 INFO  TC001_AccountRegistrationTest:42 - Validating expected Message
+2026-06-29 12:32:51 INFO  TC001_AccountRegistrationTest:63 - ************Finished TC001 Account Registration test************************
+2026-06-29 12:32:53 INFO  TC002_LoginTest:16 - *******Starting TC002 Login Test**********
+2026-06-29 12:32:55 INFO  TC002_LoginTest:39 - *******Finished TC002 Login Test**********
+2026-06-29 14:48:27 INFO  TC001_AccountRegistrationTest:22 - ************Starting TC001 Account Registration test************************
+2026-06-29 14:48:27 INFO  TC001_AccountRegistrationTest:27 - Clicked on Account Page
+2026-06-29 14:48:27 INFO  TC001_AccountRegistrationTest:29 - Clicked on Registration Page
+2026-06-29 14:48:27 INFO  TC001_AccountRegistrationTest:31 - Providing Customer detail
+2026-06-29 14:48:30 INFO  TC001_AccountRegistrationTest:42 - Validating expected Message
+2026-06-29 14:48:30 INFO  TC001_AccountRegistrationTest:63 - ************Finished TC001 Account Registration test************************
+2026-06-29 14:48:32 INFO  TC002_LoginTest:16 - *******Starting TC002 Login Test**********
+2026-06-29 14:48:34 INFO  TC002_LoginTest:39 - *******Finished TC002 Login Test**********
+2026-06-29 14:52:22 INFO  TC001_AccountRegistrationTest:22 - ************Starting TC001 Account Registration test************************
+2026-06-29 14:52:23 INFO  TC001_AccountRegistrationTest:27 - Clicked on Account Page
+2026-06-29 14:52:23 INFO  TC001_AccountRegistrationTest:29 - Clicked on Registration Page
+2026-06-29 14:52:23 INFO  TC001_AccountRegistrationTest:31 - Providing Customer detail
+2026-06-29 14:52:25 INFO  TC001_AccountRegistrationTest:42 - Validating expected Message
+2026-06-29 14:52:25 INFO  TC001_AccountRegistrationTest:63 - ************Finished TC001 Account Registration test************************
+2026-06-29 14:52:28 INFO  TC002_LoginTest:16 - *******Starting TC002 Login Test**********
+2026-06-29 14:52:29 INFO  TC002_LoginTest:39 - *******Finished TC002 Login Test**********
